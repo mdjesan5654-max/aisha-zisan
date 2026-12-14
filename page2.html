@@ -1,0 +1,18 @@
+<!DOCTYPE html>
+<html lang="bn"><head><meta charset="UTF-8"><meta name="viewport" content="width=device-width, initial-scale=1.0">
+<meta name="theme-color" content="#fce4ec"><title>আমাদের ছবির গল্প</title>
+<link rel="preconnect" href="https://fonts.googleapis.com"><link rel="preconnect" href="https://fonts.gstatic.com" crossorigin>
+<link href="https://fonts.googleapis.com/css2?family=Hind+Siliguri:wght@400;500;600;700&family=Great+Vibes&display=swap" rel="stylesheet">
+<link rel="stylesheet" href="style.css"></head><body>
+<header class="topbar"><div class="brand">Jesan ♥ Aisha</div><nav><a href="index.html">Home</a><a href="page2.html">ছবি</a><a href="page3.html">চিঠি ও চমক</a></nav></header>
+<div class="page-nav"><a href="index.html">১. Home + গান</a><a href="page2.html">২. ৬টি ছবি + গান</a><a href="page3.html">৩. চিঠি + Surprise + গান</a></div>
+
+<main><section id="gallery"><div class="section-heading"><h2>আমাদের ছবির গল্প</h2><p>কিছু মুহূর্ত, যেগুলো বারবার দেখতে ইচ্ছে করে</p></div><div class="gallery"><figure class="photo"><img src="photo1.jpg" alt="স্মৃতির ছবি 1" loading="lazy" onclick="openPhoto(this.src)"><figcaption>একটা সুন্দর মুহূর্ত ❤️</figcaption></figure><figure class="photo"><img src="photo2.jpg" alt="স্মৃতির ছবি 2" loading="lazy" onclick="openPhoto(this.src)"><figcaption>তোমার হাসির মতো সুন্দর 💗</figcaption></figure><figure class="photo"><img src="photo3.jpg" alt="স্মৃতির ছবি 3" loading="lazy" onclick="openPhoto(this.src)"><figcaption>মনে রাখার মতো দিন 🌸</figcaption></figure><figure class="photo"><img src="photo4.jpg" alt="স্মৃতির ছবি 4" loading="lazy" onclick="openPhoto(this.src)"><figcaption>আমাদের গল্পের পাতা</figcaption></figure><figure class="photo"><img src="photo5.jpg" alt="স্মৃতির ছবি 5" loading="lazy" onclick="openPhoto(this.src)"><figcaption>আরও অনেক স্মৃতি হোক</figcaption></figure><figure class="photo"><img src="photo6.jpg" alt="স্মৃতির ছবি 6" loading="lazy" onclick="openPhoto(this.src)"><figcaption>এই ছবিটাও প্রিয় 💕</figcaption></figure></div>
+<div id="lightbox" onclick="closePhoto()"><button aria-label="বন্ধ করো" onclick="closePhoto()">×</button><img id="largePhoto" alt="বড় করে দেখা ছবি"></div></section><section id="music"><div class="section-heading"><h2>এই গানটা তোমার জন্য</h2><p>আয়েশার জন্য, জেসানের পক্ষ থেকে ❤️</p></div>
+<div class="music-card"><div class="music-disc">🎵</div><h3>love_you.mp3</h3>
+<audio id="loveSong" controls loop preload="auto" autoplay>
+  <source src="love_you.mp3.m4a" type="audio/mp4">
+  তোমার ব্রাউজার অডিও চালাতে পারছে না।
+</audio>
+<p class="small" id="musicNote">ওয়েবসাইট খোলার সঙ্গে গান চালানোর চেষ্টা হবে। ব্রাউজার শব্দসহ অটো-প্লে আটকালে সাইটের নীতির কারণে স্বয়ংক্রিয়ভাবে শব্দ চালানো সম্ভব নাও হতে পারে।</p>
+</div></section></main><footer><div class="brand">Jesan ♥ Aisha</div><p>তোমার জন্য, যত্ন করে বানানো।</p></footer><script src="script.js"></script></body></html>

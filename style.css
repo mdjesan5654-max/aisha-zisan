@@ -1,0 +1,58 @@
+
+:root{--pink:#d94f83;--rose:#f48fb1;--ink:#573344;--cream:#fff8fb;--line:#f5c9d9}
+*{box-sizing:border-box}
+html{scroll-behavior:smooth}
+body{margin:0;background:#fff5f8;color:var(--ink);font-family:"Hind Siliguri",sans-serif;line-height:1.75}
+button,a{font:inherit}
+a{color:inherit}
+.topbar{position:sticky;top:0;z-index:20;background:#fff9fcf2;backdrop-filter:blur(12px);border-bottom:1px solid #f7d9e4;padding:10px 5%;display:flex;justify-content:space-between;align-items:center;gap:12px}
+.brand{font:32px "Great Vibes",cursive;color:var(--pink);white-space:nowrap}
+nav{display:flex;gap:16px;flex-wrap:wrap}
+nav a{text-decoration:none;font-size:14px;color:#85536a}
+nav a:hover{color:var(--pink)}
+.hero{min-height:78vh;display:grid;place-items:center;text-align:center;padding:70px 20px;background:radial-gradient(circle at 20% 20%,#ffe0eb,transparent 38%),radial-gradient(circle at 80% 70%,#fbd0df,transparent 35%),linear-gradient(145deg,#fff7fa,#ffeaf1)}
+.hero-inner{max-width:760px}
+.eyebrow{letter-spacing:2px;color:#a45b78;font-size:13px}
+.hero h1{font:clamp(62px,11vw,112px)/1.1 "Great Vibes",cursive;color:var(--pink);margin:12px 0}
+.hero p{font-size:18px;max-width:600px;margin:12px auto}
+.hero-heart{font-size:52px;display:inline-block;animation:pulse 1.5s infinite}
+@keyframes pulse{50%{transform:scale(1.18)}}
+.btn{border:0;border-radius:30px;background:var(--pink);color:white;padding:12px 25px;cursor:pointer;box-shadow:0 7px 18px #d94f8333;transition:.2s}
+.btn:hover{transform:translateY(-2px)}
+section{padding:68px 6%;scroll-margin-top:75px}
+.section-heading{text-align:center;margin-bottom:28px}
+.section-heading h2{font:clamp(43px,7vw,60px) "Great Vibes",cursive;color:var(--pink);margin:0}
+.section-heading p{margin:5px 0;color:#94677b}
+.paper{max-width:790px;margin:auto;background:white;border:1px solid #f8dce6;border-radius:20px;padding:clamp(23px,5vw,45px);box-shadow:0 14px 35px #9e426318}
+.paper .salute{font:38px "Great Vibes",cursive;color:var(--pink)}
+.paper p{margin:13px 0}
+.signature{font:38px "Great Vibes",cursive;color:var(--pink);margin-top:18px}
+.gallery{max-width:1050px;margin:auto;display:grid;grid-template-columns:repeat(3,minmax(0,1fr));gap:16px}
+.photo{background:white;border-radius:17px;overflow:hidden;box-shadow:0 8px 24px #9e426318;border:1px solid #f6dbe5}
+.photo img{display:block;width:100%;height:290px;object-fit:cover;cursor:zoom-in;transition:transform .35s}
+.photo:hover img{transform:scale(1.04)}
+.photo figcaption{text-align:center;padding:9px;font-size:14px;color:#966078}
+.music-card{max-width:560px;margin:auto;text-align:center;background:white;border:1px solid #f8dce6;border-radius:22px;padding:30px;box-shadow:0 12px 30px #9e426318}
+.music-disc{font-size:56px;animation:spin 8s linear infinite}
+@keyframes spin{to{transform:rotate(360deg)}}
+audio{width:100%;margin-top:18px}
+.small{font-size:13px;color:#98778a}
+.surprise{max-width:700px;margin:auto;text-align:center;padding:36px 24px;border-radius:24px;background:linear-gradient(135deg,#f7a8c3,#d94f83);color:white;box-shadow:0 12px 30px #9e426333}
+.surprise h3{font:42px "Great Vibes",cursive;margin:0}
+#giftText{display:none;margin-top:22px;padding:20px;border-radius:16px;background:#ffffff20;animation:rise .6s}
+@keyframes rise{from{opacity:0;transform:translateY(12px)}to{opacity:1;transform:none}}
+footer{text-align:center;padding:30px 15px;background:#fce4ec;color:#85536a}
+footer .brand{font-size:38px}
+.floating-heart{position:fixed;bottom:-35px;pointer-events:none;z-index:2;animation:floatUp linear forwards}
+@keyframes floatUp{to{transform:translateY(-110vh) rotate(360deg);opacity:0}}
+#lightbox{display:none;position:fixed;inset:0;background:#211019e8;z-index:50;align-items:center;justify-content:center;padding:20px}
+#lightbox img{max-width:95vw;max-height:88vh;object-fit:contain;border-radius:12px}
+#lightbox button{position:absolute;right:20px;top:15px;border:0;border-radius:50%;width:42px;height:42px;font-size:25px;background:white;color:#8c355a;cursor:pointer}
+@media(max-width:720px){.topbar{flex-direction:column}.gallery{grid-template-columns:repeat(2,minmax(0,1fr))}.photo img{height:230px}section{padding:55px 5%}}
+@media(max-width:440px){nav{justify-content:center;gap:12px}nav a{font-size:13px}.gallery{grid-template-columns:1fr}.photo img{height:280px}.hero p{font-size:16px}}
+@media(prefers-reduced-motion:reduce){*,*::before,*::after{animation-duration:.01ms!important;scroll-behavior:auto!important}}
+
+.page-nav{display:flex;justify-content:center;gap:10px;flex-wrap:wrap;padding:18px;background:#fff9fc}
+.page-nav a{padding:9px 18px;border-radius:24px;text-decoration:none;background:#fce4ec;color:#98516e}
+.page-nav a.active{background:#d94f83;color:#fff}
+.page-wrap{max-width:1100px;margin:auto}
